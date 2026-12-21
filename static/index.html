@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CheckMate · 课程作业自检</title>
+<link rel="icon" href="/mark.svg">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<button class="brand" data-do="home" aria-label="CheckMate 工作台"><img src="/mark.svg" alt="">CheckMate</button>
+<nav aria-label="主导航">
+<button data-do="home" data-icon="layout">审查工作台</button>
+<button data-do="ask" data-icon="chat">要求问答</button>
+<button data-do="history" data-icon="clock">审查记录</button>
+</nav>
+<div class="tools"><button data-do="model" id="status"><i></i>检测本地模型</button><span class="split"></span><button class="icon" data-icon="help" data-do="help" title="使用帮助" aria-label="使用帮助"></button></div>
+</div></header>
+<main class="wrap" id="main"><div class="wait">正在读取课程要求…</div></main>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="loading" hidden><div><span class="spinner"></span><strong id="progress"></strong><small>请稍候，材料仅在本机处理</small></div></div>
+<input id="files" type="file" hidden accept=".docx,.pdf,.txt,.md">
+</body>
+</html>

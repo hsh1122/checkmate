@@ -1,0 +1,2 @@
+# Only needed for text-based PDF uploads.
+pypdf==6.21.4

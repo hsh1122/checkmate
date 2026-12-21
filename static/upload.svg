@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 72" fill="none">
+<defs>
+<linearGradient id="folder" x2=".25" y2="1"><stop stop-color="#bcb2ff"/><stop offset="1" stop-color="#7860f6"/></linearGradient>
+<linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eeeaff"/></linearGradient>
+</defs>
+<ellipse cx="43" cy="63" rx="32" ry="4" fill="#e9e6ff"/>
+<g transform="rotate(-5 45 37)">
+<path d="M13 20q0-5 5-5h16l7 6h26q5 0 5 5v30q0 5-5 5H18q-5 0-5-5Z" fill="#6c52e4"/>
+<rect x="25" y="8" width="38" height="44" rx="4" fill="#ded8ff" transform="rotate(-6 44 30)"/>
+<g transform="rotate(12 44 30)"><rect x="30" y="6" width="37" height="42" rx="4" fill="url(#paper)" stroke="#e2ddff"/>
+<path d="M37 14h14M37 20h21" stroke="#c0b5fb" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M15 32q-.5-4 4-4h54q5 0 4 5l-4 24q-.6 5-6 5H24q-5 0-6-5Z" fill="url(#folder)"/>
+<path d="M46 54V37m-7 7 7-7 7 7" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M12 5q1 6 6 6-5 .5-6 6-.5-5-6-6 5-.5 6-6" fill="#ad98fe"/>
+<circle cx="78" cy="17" r="3" fill="#f9c862"/></svg>
