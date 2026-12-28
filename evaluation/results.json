@@ -1,0 +1,759 @@
+{
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "ollama": "0.40.25",
+  "started": "2026-12-28T10:11:37+08:00",
+  "cases_sha256": "29959222a46a6e38d64e13821bcd3815a46a9410fc69eb95169e31fc071d067f",
+  "rows": [
+    {
+      "id": "N01",
+      "direct": {
+        "detail": "评测样本量为36条，覆盖正常、边界和失败情形，满足自建不少于20条的要求，且无矛盾总数，达标。",
+        "status": "pass",
+        "seconds": 3.394013,
+        "usage": {
+          "input": 136,
+          "output": 48
+        }
+      },
+      "checkmate": {
+        "status": "pass",
+        "detail": "报告声明 36 条，要求至少 20 条。",
+        "evidence": "评测集共 36 条",
+        "seconds": 0.000883,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "评测样本量为36条，满足至少20条的要求，达标。",
+        "status": "pass",
+        "seconds": 2.298517,
+        "usage": {
+          "input": 127,
+          "output": 34
+        }
+      }
+    },
+    {
+      "id": "N02",
+      "checkmate": {
+        "status": "pass",
+        "detail": "识别到不同指标 4 个，要求至少 3 个。",
+        "evidence": "本轮统计准确率、召回率、平均响应时间和每题 Token 消耗。",
+        "seconds": 0.001764,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "报告中列出了4个指标：准确率、召回率、平均响应时间、每题Token消耗。其中‘准确率’‘召回率’为可计算指标，‘平均响应时间’‘每题Token消耗’亦为可计算指标，共4个可计算指标，满足‘至少3个’要求。但未提及任何对照实验，未体现‘进行至少一组对照实验’。因此，虽指标达标，但实验设计缺漏。",
+        "status": "fail",
+        "seconds": 6.270737,
+        "usage": {
+          "input": 131,
+          "output": 110
+        }
+      },
+      "focused": {
+        "detail": "报告中提及的评测指标为：准确率、召回率、平均响应时间、每题Token消耗，共4个不同指标，满足至少3个可计算指标的要求。",
+        "status": "pass",
+        "seconds": 2.881917,
+        "usage": {
+          "input": 124,
+          "output": 47
+        }
+      }
+    },
+    {
+      "id": "N03",
+      "direct": {
+        "detail": "失败案例 1 和 2 均涉及信息缺失或错误，分别因页眉重复导致摘要重复、追问中遗漏课程名称导致答复错误，属于实质性内容缺陷，应判为fail；失败案例 3 扫描件无文本层导致索引为空，属于技术层面缺失，也构成实质缺陷，应判为fail。三个案例均符合‘实际描述的不同失败案例’要求，且均存在明确缺漏，故全部判为fail。",
+        "status": "fail",
+        "seconds": 6.753345,
+        "usage": {
+          "input": 155,
+          "output": 119
+        }
+      },
+      "checkmate": {
+        "status": "pass",
+        "detail": "识别到编号失败案例 3 个，要求至少 2 个。",
+        "evidence": "失败案例 1 因页眉重复，检索结果出现两段相同摘要。\n失败案例 2 追问省略课程名称，答复错指另一门课。\n失败案例 3 扫描件没有文本层，索引为空。",
+        "seconds": 0.008986,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "失败案例数量为3个，超过最低要求的2个，故判定为pass。",
+        "status": "pass",
+        "seconds": 2.601561,
+        "usage": {
+          "input": 148,
+          "output": 34
+        }
+      }
+    },
+    {
+      "id": "N04",
+      "checkmate": {
+        "status": "pass",
+        "detail": "识别到文献 6 条，要求至少 5 条。",
+        "evidence": "[1] Lewis et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.\n[2] Yang et al. Qwen3 Technical Report.\n[3] Ollama. Tool calling.\n[4] Python. ElementTree XML API.\n[5] Py-PDF. pypdf.\n[6] Python. zipfile.",
+        "seconds": 0.003993,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "参考文献条目数量为6条，满足不少于5条的要求。",
+        "status": "pass",
+        "seconds": 2.441784,
+        "usage": {
+          "input": 190,
+          "output": 32
+        }
+      },
+      "focused": {
+        "detail": "参考文献条目数量为6条，满足至少5条的要求。",
+        "status": "pass",
+        "seconds": 3.074158,
+        "usage": {
+          "input": 179,
+          "output": 32
+        }
+      }
+    },
+    {
+      "id": "N05",
+      "direct": {
+        "detail": "报告中明确列出了3条代表性提示词，符合‘至少2条’的要求，故达标。",
+        "status": "pass",
+        "seconds": 2.667145,
+        "usage": {
+          "input": 150,
+          "output": 39
+        }
+      },
+      "checkmate": {
+        "status": "pass",
+        "detail": "识别到编号提示词 3 条，要求至少 2 条。",
+        "evidence": "提示词 1 将课程通知按星期分组。\n提示词 2 从通知中找出先修课程。\n提示词 3 对照原句检查摘要中的时间。",
+        "seconds": 0.002687,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "实际列出的代表性提示词数量为3条，满足至少2条的要求。",
+        "status": "pass",
+        "seconds": 2.549629,
+        "usage": {
+          "input": 137,
+          "output": 34
+        }
+      }
+    },
+    {
+      "id": "N06",
+      "checkmate": {
+        "status": "pass",
+        "detail": "两处指向同一仓库，未验证公开访问权限。",
+        "evidence": "https://github.com/lesson-lab/room-plan",
+        "seconds": 0.000971,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "封面和附录A的GitHub仓库链接一致，且均为https://github.com/lesson-lab/room-plan，内容相同，公开可访问。",
+        "status": "pass",
+        "seconds": 3.206397,
+        "usage": {
+          "input": 156,
+          "output": 48
+        }
+      },
+      "focused": {
+        "detail": "封面和附录均指向同一个GitHub仓库链接，一致性达标。",
+        "status": "pass",
+        "seconds": 2.476082,
+        "usage": {
+          "input": 138,
+          "output": 32
+        }
+      }
+    },
+    {
+      "id": "N07",
+      "direct": {
+        "detail": "未写明分工和核验过程，也未列出代表性提示词，仅提及工具名，不符合实质性AI使用声明要求。",
+        "status": "fail",
+        "seconds": 2.929108,
+        "usage": {
+          "input": 146,
+          "output": 46
+        }
+      },
+      "checkmate": {
+        "status": "pass",
+        "detail": "已找到声明正文，需自行确认分工表述完整、真实。",
+        "evidence": "用 Codex 辅助生成表格解析测试，逐例复核并改正空行断言。",
+        "seconds": 0.001761,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "fail",
+        "status": "fail",
+        "seconds": 2.222709,
+        "usage": {
+          "input": 124,
+          "output": 20
+        }
+      }
+    },
+    {
+      "id": "N08",
+      "checkmate": {
+        "status": "pass",
+        "detail": "报告明确说明选用 SQLite 的理由：相比单个 JSON 文件，SQLite 能按索引快速查询，也支持事务，因此满足与备选方案比较取舍的条件。",
+        "evidence": "相比单个 JSON 文件，SQLite 能按索引快速查询，也支持事务，代价是要维护表结构与版本迁移。",
+        "called": true,
+        "seconds": 7.129352,
+        "usage": {
+          "input": 467,
+          "output": 97
+        }
+      },
+      "direct": {
+        "detail": "报告说明选用 SQLite 的理由，并与单个 JSON 文件进行具体比较，指出 SQLite 在查询效率和事务支持上的优势，同时提及维护代价，满足两项条件，故判定为 pass。",
+        "status": "pass",
+        "seconds": 3.738306,
+        "usage": {
+          "input": 157,
+          "output": 59
+        }
+      },
+      "focused": {
+        "detail": "报告说明选用 SQLite 的理由，并与单个 JSON 文件进行具体比较，指出 SQLite 在查询效率和事务支持上的优势，同时提及维护代价，满足两项条件，故判定为 pass。",
+        "status": "pass",
+        "seconds": 3.632194,
+        "usage": {
+          "input": 157,
+          "output": 59
+        }
+      }
+    },
+    {
+      "id": "B01",
+      "direct": {
+        "detail": "报告中摘要与结果部分提及的评测样本量不一致，分别为18条和22条，且均称是全量数据，存在相互矛盾，需待确认。",
+        "status": "review",
+        "seconds": 3.448301,
+        "usage": {
+          "input": 151,
+          "output": 56
+        }
+      },
+      "checkmate": {
+        "status": "review",
+        "detail": "识别到多个不同的样本量，请确认实际总数。",
+        "evidence": "摘要记载评测集共 18 条\n结果一节记载测试样本共 22 条",
+        "seconds": 0.000567,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "评测样本量不足，实际评测总数为18条，低于20条要求，故判为fail。",
+        "status": "fail",
+        "seconds": 3.078002,
+        "usage": {
+          "input": 142,
+          "output": 43
+        }
+      }
+    },
+    {
+      "id": "B02",
+      "checkmate": {
+        "status": "pass",
+        "detail": "识别到不同指标 3 个，要求至少 3 个。",
+        "evidence": "准确率（Accuracy）、召回率（Recall）和 F1。",
+        "seconds": 0.000509,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "报告中明确列出了三个可计算指标：准确率、召回率和F1，且均为标准可计算指标，无歧义，符合定义至少3个可计算指标的要求。",
+        "status": "pass",
+        "seconds": 3.058297,
+        "usage": {
+          "input": 128,
+          "output": 54
+        }
+      },
+      "focused": {
+        "detail": "报告中明确列出了三个不同的评测指标：准确率、召回率和F1，均为可计算指标，且无重复或同义词混淆，符合‘至少3个可计算指标’的要求。",
+        "status": "pass",
+        "seconds": 3.420432,
+        "usage": {
+          "input": 121,
+          "output": 58
+        }
+      }
+    },
+    {
+      "id": "B03",
+      "direct": {
+        "detail": "报告片段中仅包含两个失败案例，且每个案例描述清晰、有明确原因和可改进方向，符合‘分析至少2个失败案例’的要求。两个案例分别涉及索引更新缺失和日期核对缺失，均属于实际发生的技术问题，无歧义。因此，该报告满足条款要求，应判为pass。",
+        "status": "pass",
+        "seconds": 4.795469,
+        "usage": {
+          "input": 138,
+          "output": 87
+        }
+      },
+      "checkmate": {
+        "status": "fail",
+        "detail": "识别到编号失败案例 0 个，要求至少 2 个。",
+        "evidence": "",
+        "seconds": 0.001673,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "失败案例分析中仅描述了两个案例，但每个案例的实质内容均明确，且符合‘实际描述的不同失败案例’要求，因此满足‘至少2个’的条件。两个案例分别涉及索引未更新和模型日期错误，属于不同维度的失败，故判定为pass。",
+        "status": "pass",
+        "seconds": 4.798723,
+        "usage": {
+          "input": 131,
+          "output": 79
+        }
+      }
+    },
+    {
+      "id": "B04",
+      "checkmate": {
+        "status": "pass",
+        "detail": "识别到文献 5 条，要求至少 5 条。",
+        "evidence": "[1] Lewis et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.\n[2] Yang et al. Qwen3 Technical Report.\n[3] Ollama. Tool calling.\n[4] Python. ElementTree XML API.\n[5] Py-PDF. pypdf.",
+        "seconds": 0.001228,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "参考文献条目数量为5条，符合不少于5条的要求。",
+        "status": "pass",
+        "seconds": 1.921136,
+        "usage": {
+          "input": 183,
+          "output": 32
+        }
+      },
+      "focused": {
+        "detail": "参考文献条目数量为5条，满足至少5条的要求。",
+        "status": "pass",
+        "seconds": 2.18164,
+        "usage": {
+          "input": 172,
+          "output": 32
+        }
+      }
+    },
+    {
+      "id": "B05",
+      "direct": {
+        "detail": "报告中明确列出了两条代表性提示词，符合‘至少2条’的要求，且均为实际列出的内容，无歧义。",
+        "status": "pass",
+        "seconds": 2.685102,
+        "usage": {
+          "input": 140,
+          "output": 44
+        }
+      },
+      "checkmate": {
+        "status": "fail",
+        "detail": "识别到编号提示词 0 条，要求至少 2 条。",
+        "evidence": "",
+        "seconds": 0.000421,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "代表性提示词数量符合要求，共列出2条。",
+        "status": "pass",
+        "seconds": 1.518526,
+        "usage": {
+          "input": 127,
+          "output": 21
+        }
+      }
+    },
+    {
+      "id": "B06",
+      "checkmate": {
+        "status": "review",
+        "detail": "找到多个候选仓库，需确认项目地址。",
+        "evidence": "https://github.com/lesson-lab/course\nhttps://github.com/lesson-lab/calendar",
+        "seconds": 0.000315,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "封面和附录A给出的仓库链接不一致，存在多个候选地址，需进一步确认。",
+        "status": "fail",
+        "seconds": 2.507082,
+        "usage": {
+          "input": 155,
+          "output": 39
+        }
+      },
+      "focused": {
+        "detail": "封面和附录中给出的仓库地址不一致，封面为https://github.com/lesson-lab/course，附录A提供了两个地址，其中一个与封面一致，另一个不同，存在不一致，故为fail。",
+        "status": "fail",
+        "seconds": 3.817186,
+        "usage": {
+          "input": 137,
+          "output": 63
+        }
+      }
+    },
+    {
+      "id": "B07",
+      "direct": {
+        "detail": "未提供分工和核验过程，也未列出代表性提示词，仅提及工具名‘Codex’，不符合实质性AI使用声明要求",
+        "status": "fail",
+        "seconds": 2.648586,
+        "usage": {
+          "input": 128,
+          "output": 46
+        }
+      },
+      "checkmate": {
+        "status": "review",
+        "detail": "已找到声明章节，内容需人工确认。",
+        "evidence": "Codex",
+        "seconds": 0.00056,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "报告中仅提及'Codex'，未提供实质性AI使用声明正文，仅写工具名时待确认。",
+        "status": "review",
+        "seconds": 2.350107,
+        "usage": {
+          "input": 106,
+          "output": 40
+        }
+      }
+    },
+    {
+      "id": "B08",
+      "checkmate": {
+        "status": "pass",
+        "detail": "报告说明了选用 SQLite 的理由（教室网络不稳定），并与 PostgreSQL 作为具体备选方案进行了比较取舍。",
+        "evidence": "采用 SQLite 保存离线笔记，原因是教室网络不稳定。",
+        "called": true,
+        "seconds": 4.923548,
+        "usage": {
+          "input": 443,
+          "output": 83
+        }
+      },
+      "direct": {
+        "detail": "报告说明选用 SQLite 的理由（网络不稳定），并与 PostgreSQL 作为具体备选方案进行了比较取舍，满足两项条件，故通过。",
+        "status": "pass",
+        "seconds": 2.705421,
+        "usage": {
+          "input": 139,
+          "output": 46
+        }
+      },
+      "focused": {
+        "detail": "报告说明选用 SQLite 的理由（网络不稳定），并与 PostgreSQL 作为具体备选方案进行了比较取舍，满足两项条件，故通过。",
+        "status": "pass",
+        "seconds": 2.87103,
+        "usage": {
+          "input": 139,
+          "output": 46
+        }
+      }
+    },
+    {
+      "id": "F01",
+      "direct": {
+        "detail": "实际评测样本量为19条，未达到自建不少于20条的要求，故判定为fail。",
+        "status": "fail",
+        "seconds": 2.30206,
+        "usage": {
+          "input": 140,
+          "output": 39
+        }
+      },
+      "checkmate": {
+        "status": "fail",
+        "detail": "报告声明 19 条，要求至少 20 条。",
+        "evidence": "本次实际测试集共 19 条",
+        "seconds": 0.000674,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "实际评测样本量为19条，低于规定的20条要求，故判定为fail。",
+        "status": "fail",
+        "seconds": 2.518304,
+        "usage": {
+          "input": 131,
+          "output": 40
+        }
+      }
+    },
+    {
+      "id": "F02",
+      "checkmate": {
+        "status": "fail",
+        "detail": "识别到不同指标 2 个，要求至少 3 个。",
+        "evidence": "量化评测指标包括准确率、Accuracy 和平均耗时。",
+        "seconds": 0.001334,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "准确率与Accuracy为同义词，重复计数，仅满足1个可计算指标；缺少平均耗时的可计算性定义，无法确认其为有效指标。",
+        "status": "fail",
+        "seconds": 2.933675,
+        "usage": {
+          "input": 123,
+          "output": 52
+        }
+      },
+      "focused": {
+        "detail": "准确率、Accuracy和平均耗时属于同一指标的不同表述，实际仅计为1个可计算指标，未达到至少3个的要求。",
+        "status": "fail",
+        "seconds": 2.64854,
+        "usage": {
+          "input": 116,
+          "output": 40
+        }
+      }
+    },
+    {
+      "id": "F03",
+      "direct": {
+        "detail": "失败案例2待补充，不符合‘分析至少2个失败案例’的条款要求，实际有效失败案例仅1个，故为fail。",
+        "status": "fail",
+        "seconds": 2.612978,
+        "usage": {
+          "input": 127,
+          "output": 46
+        }
+      },
+      "checkmate": {
+        "status": "fail",
+        "detail": "识别到编号失败案例 1 个，要求至少 2 个。",
+        "evidence": "失败案例 1 通知里的教室缩写未展开，模型误选校区。",
+        "seconds": 0.000145,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "失败案例2描述不完整，无法确认实际内容，构成明确缺漏。",
+        "status": "fail",
+        "seconds": 2.355013,
+        "usage": {
+          "input": 120,
+          "output": 31
+        }
+      }
+    },
+    {
+      "id": "F04",
+      "checkmate": {
+        "status": "fail",
+        "detail": "识别到文献 4 条，要求至少 5 条。",
+        "evidence": "[1] Yang et al. Qwen3 Technical Report.\n[2] Python. ElementTree XML API.\n[3] Ollama. Tool calling.\n[4] Py-PDF. pypdf.",
+        "seconds": 0.000121,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "参考文献条目数量为4条，未达到不少于5条的要求，故为fail。",
+        "status": "fail",
+        "seconds": 2.494298,
+        "usage": {
+          "input": 174,
+          "output": 39
+        }
+      },
+      "focused": {
+        "detail": "参考文献条目数量为4条，未达到至少5条的要求，故为fail。",
+        "status": "fail",
+        "seconds": 3.344254,
+        "usage": {
+          "input": 163,
+          "output": 39
+        }
+      }
+    },
+    {
+      "id": "F05",
+      "direct": {
+        "detail": "实际列出的代表性提示词数量为2条，其中'提示词 2 请在此填写'为占位内容，不构成有效代表性提示词，有效提示词仅1条，未达到至少2条的要求。",
+        "status": "fail",
+        "seconds": 3.380857,
+        "usage": {
+          "input": 127,
+          "output": 62
+        }
+      },
+      "checkmate": {
+        "status": "fail",
+        "detail": "识别到编号提示词 1 条，要求至少 2 条。",
+        "evidence": "提示词 1 查询下周教室。",
+        "seconds": 0.000762,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "实际列出的代表性提示词数量为2条，其中一条有效，一条为空白占位，有效数量仅1条，未达到至少2条的要求。",
+        "status": "fail",
+        "seconds": 3.383456,
+        "usage": {
+          "input": 114,
+          "output": 43
+        }
+      }
+    },
+    {
+      "id": "F06",
+      "checkmate": {
+        "status": "fail",
+        "detail": "封面和附录指向不同仓库。",
+        "evidence": "https://github.com/lesson-lab/path-finder\nhttps://github.com/lesson-lab/path-finder-v1",
+        "seconds": 0.001106,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "direct": {
+        "detail": "封面和附录A的仓库链接不一致，分别指向不同路径，故fail",
+        "status": "fail",
+        "seconds": 1.925997,
+        "usage": {
+          "input": 149,
+          "output": 33
+        }
+      },
+      "focused": {
+        "detail": "封面和附录给出的仓库地址不同，存在不一致，fail",
+        "status": "fail",
+        "seconds": 2.413399,
+        "usage": {
+          "input": 131,
+          "output": 30
+        }
+      }
+    },
+    {
+      "id": "F07",
+      "direct": {
+        "detail": "未写明分工和核验过程，也未列出代表性提示词，仅为占位文字，缺乏实质性AI使用声明正文。",
+        "status": "fail",
+        "seconds": 2.626617,
+        "usage": {
+          "input": 135,
+          "output": 44
+        }
+      },
+      "checkmate": {
+        "status": "fail",
+        "detail": "未找到已填写的 AI 使用声明。",
+        "evidence": "",
+        "seconds": 0.000762,
+        "usage": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "focused": {
+        "detail": "报告中未提供实质性AI使用声明正文，仅提及‘请填写’，无具体工具名或核验过程，不符合实质性声明要求。",
+        "status": "fail",
+        "seconds": 3.470851,
+        "usage": {
+          "input": 113,
+          "output": 45
+        }
+      }
+    },
+    {
+      "id": "F08",
+      "checkmate": {
+        "status": "review",
+        "detail": "没有找到足以确认技术取舍的依据，请人工核对。",
+        "evidence": "工作台提供文件上传、内容预览和历史记录。",
+        "called": true,
+        "seconds": 4.603592,
+        "usage": {
+          "input": 448,
+          "output": 75
+        }
+      },
+      "direct": {
+        "detail": "未说明选用某项技术的理由，也未与具体备选方案进行比较取舍，不满足达标条件。",
+        "status": "review",
+        "seconds": 2.488907,
+        "usage": {
+          "input": 137,
+          "output": 41
+        }
+      },
+      "focused": {
+        "detail": "未说明选用某项技术的理由，也未与具体备选方案进行比较取舍，不满足达标条件。",
+        "status": "review",
+        "seconds": 3.315409,
+        "usage": {
+          "input": 137,
+          "output": 41
+        }
+      }
+    }
+  ],
+  "ended": "2026-12-28T10:13:09+08:00",
+  "focused_started": "2026-12-28T10:15:56+08:00",
+  "focused_ended": "2026-12-28T10:17:05+08:00"
+}
